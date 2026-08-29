@@ -17,11 +17,11 @@
     "precommit": "npm run -s lint && npm run -s build"
   },
   "devDependencies": {
-    "@babel/core": "7.4.3",
+    "@babel/core": "7.29.6",
     "@babel/preset-env": "7.4.3",
-    "eslint": "5.16.0",
-    "ghu": "0.17.0",
-    "jquery": "3.3.1",
+    "eslint": "10.8.0",
+    "ghu": "0.28.5",
+    "jquery": "3.5.0",
     "normalize.css": "8.0.1",
     "scar": "1.5.0"
   },
